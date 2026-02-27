@@ -8,7 +8,7 @@ export default function Home(){
                     <p>Fly tech builds modern aviation technology solutions designed to 
                         transform how the world travels.</p>
                      <div className="home-buttons">
-                       <button className="primary-btn">GET STARTED</button> 
+                       <button className="primary-btn">Get Started</button> 
                        <button className="secondary-btn">Learn More</button>
                     </div>   
 
