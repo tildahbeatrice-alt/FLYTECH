@@ -25,3 +25,11 @@
     justify-content: center;
     gap: 20px;
 }
+
+.footer-links li:hover{
+    color: #00bfff;
+}
+.footer-links li a{
+    text-decoration: none;
+    color: inherit;
+}

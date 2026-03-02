@@ -1,6 +1,7 @@
 #services{
     padding: 100px 80px;
     background-color: #eef6ff;
+    scroll-margin-top: 90px;
 }
 .services-container{
     display: flex;

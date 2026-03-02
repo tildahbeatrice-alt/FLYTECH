@@ -1,5 +1,6 @@
 #contact{
     padding: 80px 60px;
+    scroll-margin-top: 90px;
 }
 .contact-container{
     max-width: 600px;

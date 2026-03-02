@@ -22,3 +22,7 @@
 .nav-links li:hover{
     color: aqua;
 }
+.nav-links li a{
+    text-decoration: none;
+    color: inherit;
+}
