@@ -1,10 +1,14 @@
 import "../styles/services.css"
-export default function Services(){
+import { FiFolderPlus } from "react-icons/fi";
+import { GoGraph } from "react-icons/go";
+import { CiCloudOn } from "react-icons/ci";
+import { FaGears } from "react-icons/fa6";
+export default function Services({title}){
     return(
         <section id="services">
             <div className="services-container">
                 <div className="services-left">
-                    <h2>What we build</h2>
+                    <h2>{title}</h2>
                     <p>Flytech is a foreward-thinking aviation technology company
                     focused on building scalable, modern and intelligent systems
                     for the future of air travel.</p>
@@ -13,21 +17,25 @@ export default function Services(){
                 </div>
                 <div className="services-right">
                     <div className="service-box">
+                        <FiFolderPlus className="service-icons"/>
                         <h3>Flight Intelligence</h3>
                         <p> Real time monitoring and operational optimization</p>
 
                     </div>
                     <div className="service-box">
+                        <GoGraph className="service-icons"/>
                         <h3>Predictive Analytics</h3>
                         <p> AI powered insights to improve performance and safety</p>
 
                     </div>
                     <div className="service-box">
+                        <CiCloudOn className="service-icons"/>
                         <h3>Cloud Infrustructure</h3>
                         <p> Secure and scallable systems built for aviation companies</p>
 
                     </div>
                     <div className="service-box">
+                        <FaGears className="service-icons"/>
                         <h3>Automation Systems</h3>
                         <p>Smart workflow automation for efficient operations</p>
 

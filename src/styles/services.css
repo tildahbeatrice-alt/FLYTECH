@@ -48,3 +48,8 @@ img{
 .service-box p{
     color: #555;
 }
+.service-icons{
+    font-size: 32px;
+    color: #0a1f44;
+    margin-bottom: 10px;
+}

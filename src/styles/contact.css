@@ -54,3 +54,6 @@
 .contact-btn:hover{
     background-color: #00bfff;
 }
+.success-message{
+    color: green;
+}

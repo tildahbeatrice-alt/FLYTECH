@@ -1,4 +1,7 @@
-import "../styles/about.css"
+import "../styles/about.css";
+import { FaBookOpen } from "react-icons/fa";
+import { FaEye } from "react-icons/fa";
+import { FaBars } from "react-icons/fa";
 export default function About(){
     return(
         <section id="about">
@@ -11,6 +14,7 @@ export default function About(){
             </div>
             <div className="about-cards">
                 <div className="about-card">
+                    <FaBookOpen  className="about-icon"/>
                     <h3>Our Mission</h3>
                     <p>
                         To modernize aviation systems and deliver innovative digital infrustructure 
@@ -18,6 +22,7 @@ export default function About(){
                     </p>
                 </div>
                 <div className="about-card">
+                    <FaEye className="about-icon"/>
                     <h3>Our Vision</h3>
                     <p>
                         To modernize aviation systems and deliver innovative digital infrustructure 
@@ -25,6 +30,7 @@ export default function About(){
                     </p>
                 </div>
                 <div className="about-card">
+                    <FaBars className="about-icon"/>
                     <h3>Our Values</h3>
                     <p>
                         To modernize aviation systems and deliver innovative digital infrustructure 
